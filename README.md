@@ -77,7 +77,8 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## OUTPUT
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/64dc1329-de21-484c-ac0b-89a4aa6d1ec0" />
+<img width="2096" height="1184" alt="image" src="https://github.com/user-attachments/assets/b6703098-bdec-4eea-bc86-00d3f08ea768" />
+
 
 
 ## RESULT
